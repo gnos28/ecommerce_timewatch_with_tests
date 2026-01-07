@@ -1,5 +1,5 @@
 import "./style.css";
-import Button from "react-bootstrap/Button";
+import { Button, Form } from "react-bootstrap";
 import * as Icon from "react-bootstrap-icons";
 import { Link } from "react-router-dom";
 import { useDispatch, connect } from "react-redux";
@@ -14,103 +14,91 @@ import {
 function ProductTrElement(props) {
   const dispatch = useDispatch();
 
-  let addToCart = props.addToCart;
-  let adjustQuantity = props.adjustQuantity;
-  let deleteFromCart = props.deleteFromCart;
-  let deleteFromWish = props.deleteFromWish;
-  const LoadCurrentItem = props.LoadCurrentItem;
+  const { product, isWish, isCart, deleteFromWish, addToCart, adjustQuantity, deleteFromCart, LoadCurrentItem } = props;
 
-  const [inputQty, setinputQty] = useState(props.product.qty);
-  const [subTotal, setsubTotal] = useState(0);
-
-  useEffect(() => {
-    const input = document.querySelector('input');
-    const subTotalll = inputQty * props.product.price;
-    setsubTotal(subTotal + subTotalll);
-    let subTotShow = input.parentNode.parentNode.children[4];
-    subTotShow.innerHTML = `${subTotalll}`;
-    }, [inputQty, setsubTotal, props.product.price])
+  const [inputQty, setinputQty] = useState(product.qty || 1);
 
   const onChangeQuantity = (event) => {
-    event.preventDefault();
-    let btn = event.currentTarget;
-    setinputQty(btn.value);
-    adjustQuantity(props.product.id, btn.value);
-    if (btn.value === btn.max) {
-      alert("This is the last quantity for this product");
+    const value = parseInt(event.target.value);
+    setinputQty(value);
+    adjustQuantity(product.id, value);
+    
+    if (value >= product.maxQuantity) {
+      dispatch({ 
+        type: "SHOW_NOTIFICATION", 
+        payload: { message: "This is the maximum available quantity for this product.", title: "Limit Reached" } 
+      });
     }
-    const subTotall = inputQty * props.product.price;
-    setsubTotal(subTotal + subTotall);
-    let subTotShow = btn.parentNode.parentNode.children[4];
-    subTotShow.innerHTML = `${subTotall}`;
+  };
+
+  const handleAddToCart = (e) => {
+    e.preventDefault();
+    addToCart(e, product, product.id);
+    dispatch({ 
+      type: "SHOW_NOTIFICATION", 
+      payload: { message: `${product.name} has been added to your cart!`, title: "Added to Cart" } 
+    });
   };
 
   return (
-    <tr key={props.product.id}>
-      <td>
-        <Link to={`/product/${props.product.id}`}>
+    <tr key={product.id}>
+      <td className="text-center" style={{ width: '120px' }}>
+        <Link to={`/product/${product.id}`} onClick={() => LoadCurrentItem(product)}>
           <img
-            src={props.product.src}
-            alt="productImg"
-            onClick={() => LoadCurrentItem(props.product)}
+            src={product.src}
+            alt={product.name}
+            style={{ width: '80px', height: 'auto', borderRadius: '4px' }}
           />
         </Link>
       </td>
-      <td onClick={() => LoadCurrentItem(props.product)}>
-        <Link to={`/product/${props.product.id}`}>{props.product.name}</Link>
+      <td>
+        <Link to={`/product/${product.id}`} onClick={() => LoadCurrentItem(product)} className="fw-bold text-dark text-decoration-none">
+          {product.name}
+        </Link>
+        <div className="small text-muted">{product.category}</div>
       </td>
-      <td className="price-new">{props.product.price}$</td>
-      {!props.isWish ? (
-        <td>
-          <input
+      <td className="text-center">{product.price}$</td>
+      {!isWish ? (
+        <td style={{ width: '100px' }}>
+          <Form.Control
             type="number"
-            id="qty"
-            name="qty"
             min="1"
-            max={props.product.maxQuantity}
-            step="1"
-            // defaultValue="1"
+            max={product.maxQuantity}
             value={inputQty}
             onChange={onChangeQuantity}
+            size="sm"
           />
         </td>
-      ) : (
-        ""
-      )}
-      {!props.isWish ? (
-        <td className="subTotalShow">{props.product.price}</td>
-      ) : (
-        ""
-      )}
-      <td>
-        {!props.isCart ? (
+      ) : null}
+      {!isWish ? (
+        <td className="text-center fw-bold">{(inputQty * product.price).toFixed(2)}$</td>
+      ) : null}
+      <td className="text-center">
+        {!isCart ? (
           <Button
             variant="dark"
             size="sm"
-            onClick={(e) => addToCart(e, props.product, props.product.id)}
+            onClick={handleAddToCart}
           >
             Add To Cart
           </Button>
         ) : (
           <Button
-            variant="dark"
+            variant="outline-danger"
             size="sm"
-            className="ms-2"
-            onClick={(e) => deleteFromCart(e, props.product.id)}
+            onClick={(e) => deleteFromCart(e, product.id)}
           >
-            <Icon.Trash></Icon.Trash>
+            <Icon.Trash />
           </Button>
         )}
-        {!props.isWish ? (
-          ""
-        ) : (
+        {isWish && (
           <Button
-            variant="dark"
+            variant="outline-danger"
             size="sm"
             className="ms-2"
-            onClick={(e) => deleteFromWish(e, props.product)}
+            onClick={(e) => deleteFromWish(e, product)}
           >
-            <Icon.Trash></Icon.Trash>
+            <Icon.Trash />
           </Button>
         )}
       </td>

@@ -2,86 +2,82 @@ import { connect, useDispatch } from "react-redux";
 import { addToCart, adjustQuantity } from "../redux/reducers/cart-actios";
 import Card from "react-bootstrap/Card";
 import Button from "react-bootstrap/Button";
-import { ButtonGroup, Container } from "react-bootstrap";
+import { ButtonGroup, Container, Row, Col } from "react-bootstrap";
 import * as Icon from "react-bootstrap-icons";
 import ReactStars from "react-rating-stars-component";
 
 function CurrentProductPage({ currentItem, addToCart, adjustQuantity }) {
-  const priceOld = {
-    textDecorationLine: "line-through",
-    color: "#afaaaa",
-  };
-
   const dispatch = useDispatch();
+
+  if (!currentItem) return <Container className="my-5 text-center"><h3>Product not found</h3></Container>;
+
   const handleToWish = (e, data) => {
     e.preventDefault();
-    let btn = e.currentTarget;
-    dispatch({ type: "ADD_TO_WISH", payload: { product: data, button: btn } });
+    dispatch({ type: "ADD_TO_WISH", payload: { product: data, button: { setAttribute: () => {}, style: {} } } });
+    dispatch({ 
+      type: "SHOW_NOTIFICATION", 
+      payload: { message: `${data.name} has been added to your wishlist!`, title: "Added to Wishlist" } 
+    });
   };
 
-  /*const [inputQty, setinputQty] = useState(currentItem.qty);
-  const onChangeQuantity = (event) => {
-    event.preventDefault();
-    let btn = event.currentTarget;
-    setinputQty(parseInt(btn.value));
-    adjustQuantity(currentItem.id, parseInt(btn.value));
-    console.log(inputQty,"11");
-    if (btn.value === btn.max) {
-      alert("This is the last quantity for this product");
-      /*let addCartBtn = btn.parentNode.children[2];
-    addCartBtn.setAttribute("disabled", "true");
-    addCartBtn.setAttribute("variant", "danger");
-    addCartBtn.classList.remove("btn-dark");
-    addCartBtn.classList.toggle("btn-danger");
-    addCartBtn.innerHTML = "sold out";
-    }
-  };*/
-console.log(currentItem, "curr");
+  const handleAddToCart = (e) => {
+    e.preventDefault();
+    addToCart(e, currentItem, currentItem.id);
+    dispatch({ 
+      type: "SHOW_NOTIFICATION", 
+      payload: { message: `${currentItem.name} has been added to your cart!`, title: "Added to Cart" } 
+    });
+  };
+
   return (
-    <Container className="my-3">
-      <Card className="border-0 position-relative flex-row">
-        <img src={currentItem.src} height="500px" width="400px" alt="" />
-        <Card.Body className="w-50 text-left mt-5">
-          <Card.Title>{currentItem.name}</Card.Title>
+    <Container className="my-5">
+      <Row className="bg-white p-4 rounded shadow-sm">
+        <Col md={6}>
+          <img src={currentItem.src} className="img-fluid rounded" alt={currentItem.name} style={{ maxHeight: '500px', objectFit: 'contain' }} />
+        </Col>
+        <Col md={6} className="d-flex flex-column justify-content-center">
+          <div className="mb-2 text-muted text-uppercase small">{currentItem.category} | {currentItem.gender}</div>
+          <h2 className="mb-3">{currentItem.name}</h2>
           <ReactStars
             count={5}
             size={24}
             color="gray"
             a11y={true}
-            edit={true}
-            isHalf="true"
+            edit={false}
+            isHalf={true}
             value={currentItem.rating}
             activeColor="#ffd700"
           />
-          <hr></hr>
-          <Card.Text className="price-new mb-0">{currentItem.price}$</Card.Text>
-          <Card.Text className="price-old" style={priceOld}>
-            {!currentItem.oldPrice ? "" : currentItem.oldPrice}
-          </Card.Text>
-          <hr></hr>
-          <Card.Text>{currentItem.description}</Card.Text>
-          <ButtonGroup className="mt-5 btnGroup d-flex justify-content-center mb-3 position-absolute">
+          <div className="my-4">
+            <h3 className="text-primary">{currentItem.price}$</h3>
+            {currentItem.oldPrice && <span className="text-muted text-decoration-line-through">{currentItem.oldPrice}$</span>}
+          </div>
+          <p className="text-muted mb-5">{currentItem.description}</p>
+          
+          <div className="d-flex gap-3">
             <Button
-              variant="dark"
-              className="wish me-3"
-              size="sm"
-              id={currentItem.id}
-              name={currentItem.name}
+              variant="outline-dark"
+              className="px-4 py-2"
               onClick={(e) => handleToWish(e, currentItem)}
               disabled={currentItem.isAddedToWishlist}
             >
-              <Icon.Heart color={currentItem.isAddedToWishlist === true ? "red" : "white"}></Icon.Heart>
+              <Icon.Heart className="me-2" color={currentItem.isAddedToWishlist === true ? "red" : "currentColor"} />
+              {currentItem.isAddedToWishlist ? "Wishlisted" : "Add to Wishlist"}
             </Button>
             <Button
               variant="dark"
-              size="sm"
-              onClick={(e) => addToCart(e, currentItem, currentItem.id)}
+              className="px-5 py-2"
+              onClick={handleAddToCart}
             >
               Add To Cart
             </Button>
-          </ButtonGroup>
-        </Card.Body>
-      </Card>
+          </div>
+          <div className="mt-4 p-3 bg-light rounded">
+            <small className="text-muted d-block">Delivery:</small>
+            <strong>Arrives in {currentItem.deliveryDays} business days</strong>
+          </div>
+        </Col>
+      </Row>
     </Container>
   );
 }

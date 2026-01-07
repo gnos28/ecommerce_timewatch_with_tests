@@ -21,13 +21,8 @@ const ReduxWish = (state: WishState = initialState, action: Action): WishState =
       );
 
       if (inWish) {
-         alert(`${action.payload.product.name} is already in wish list`);
          return state;
       } else {
-         alert(`${action.payload.product.name} is added to wish successfuly`);
-         action.payload.button.setAttribute("disabled", "true");
-         action.payload.button.style.color = "red";
-         
          const newItem: WishItem = {
              ...item,
              toCountWish: 1,
