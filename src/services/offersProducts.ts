@@ -12,7 +12,7 @@ const offersPro = [
   {
     id: 1,
     src: product1,
-    name: "product1",
+    name: "Classic Heritage",
     price: 300,
     oldPrice: 420,
     rating: 4,
@@ -25,7 +25,7 @@ const offersPro = [
   {
     id: 2,
     src: product2,
-    name: "product2",
+    name: "Oceanic Pro",
     price: 400,
     oldPrice: 470,
     rating: 3,
@@ -38,7 +38,7 @@ const offersPro = [
   {
     id: 3,
     src: product3,
-    name: "product3",
+    name: "Silver Mist",
     price: 370,
     oldPrice: 410,
     rating: 3.5,
@@ -51,7 +51,7 @@ const offersPro = [
   {
     id: 4,
     src: product4,
-    name: "product4",
+    name: "Night Stealth",
     price: 500,
     oldPrice: 540,
     rating: 4.5,
@@ -64,7 +64,7 @@ const offersPro = [
   {
     id: 5,
     src: product5,
-    name: "product5",
+    name: "Rose Gold Dream",
     price: 250,
     oldPrice: 300,
     rating: 5,
