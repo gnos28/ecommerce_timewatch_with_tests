@@ -26,18 +26,8 @@ const cartReducer = (state: CartState = INITIAL_STATE, action: Action): CartStat
 
       const currentQtyInCart = state.cart.find(cartItem => cartItem.id === item.id)?.qty || 0;
 
-      //
       if (currentQtyInCart >= item.maxQuantity) {
-        alert("Sorry, the quantity for this product is finished");
-        let btn = action.payload.event.currentTarget;
-        btn.setAttribute("disabled", "true");
-        btn.setAttribute("variant", "danger");
-        btn.classList.remove("btn-dark");
-        btn.classList.toggle("btn-danger");
-        btn.innerHTML = "sold out";
         return state; 
-      } else {
-        alert(`${item.name} is added to cart successfuly`);
       }
 
       //check if the item is in cart already
