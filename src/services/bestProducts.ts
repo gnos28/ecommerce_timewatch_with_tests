@@ -17,7 +17,7 @@ const bestPro = [
     maxQuantity: 10,
     description:
       "More room to move. With 80GB or 160GB of storage and up to 40 hours of battery life, the new lorem ippsum dolor dummy lets you enjoy up to 40,000 songs or up to 200 hours of video or any combination wherever you go. Cover Flow. Browse through your music collection by flipping..",
-    isAddedToWishlist: false,
+    isAddedToWishlist: false, category: "watch", gender: "men", deliveryDays: 3,
   },
   {
     id: 2,
@@ -28,7 +28,7 @@ const bestPro = [
     maxQuantity: 2,
     description:
       "More room to move. With 80GB or 160GB of storage and up to 40 hours of battery life, the new lorem ippsum dolor dummy lets you enjoy up to 40,000 songs or up to 200 hours of video or any combination wherever you go. Cover Flow. Browse through your music collection by flipping..",
-    isAddedToWishlist: false,
+    isAddedToWishlist: false, category: "watch", gender: "men", deliveryDays: 3,
   },
   {
     id: 3,
@@ -39,7 +39,7 @@ const bestPro = [
     maxQuantity: 10,
     description:
       "More room to move. With 80GB or 160GB of storage and up to 40 hours of battery life, the new lorem ippsum dolor dummy lets you enjoy up to 40,000 songs or up to 200 hours of video or any combination wherever you go. Cover Flow. Browse through your music collection by flipping..",
-    isAddedToWishlist: false,
+    isAddedToWishlist: false, category: "watch", gender: "men", deliveryDays: 3,
   },
   {
     id: 4,
@@ -50,7 +50,7 @@ const bestPro = [
     maxQuantity: 10,
     description:
       "More room to move. With 80GB or 160GB of storage and up to 40 hours of battery life, the new lorem ippsum dolor dummy lets you enjoy up to 40,000 songs or up to 200 hours of video or any combination wherever you go. Cover Flow. Browse through your music collection by flipping..",
-    isAddedToWishlist: false,
+    isAddedToWishlist: false, category: "watch", gender: "men", deliveryDays: 3,
   },
 ];
 
