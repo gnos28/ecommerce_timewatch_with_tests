@@ -31,6 +31,7 @@
     "start": "export NODE_OPTIONS=--openssl-legacy-provider && react-scripts start",
     "build": "export NODE_OPTIONS=--openssl-legacy-provider && react-scripts build",
     "test": "export NODE_OPTIONS=--openssl-legacy-provider && react-scripts test",
+    "test:coverage": "export NODE_OPTIONS=--openssl-legacy-provider && react-scripts test --watchAll=false --coverage --collectCoverageFrom='src/**/*.{ts,tsx}' --collectCoverageFrom='!src/**/*.d.ts' --collectCoverageFrom='!src/index.tsx' --collectCoverageFrom='!src/reportWebVitals.ts' --collectCoverageFrom='!src/setupTests.ts'",
     "eject": "react-scripts eject"
   },
   "eslintConfig": {
