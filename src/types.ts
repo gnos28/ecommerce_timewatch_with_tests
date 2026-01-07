@@ -7,6 +7,10 @@ export interface Product {
   maxQuantity: number;
   description: string;
   isAddedToWishlist: boolean;
+  oldPrice?: number;
+  category: string;
+  gender: string;
+  deliveryDays: number;
 }
 
 export interface CartItem extends Product {
@@ -37,7 +41,14 @@ export interface WishState {
   wish: WishItem[];
 }
 
+export interface NotificationState {
+  isOpen: boolean;
+  message: string;
+  title: string;
+}
+
 export interface RootState {
   rCart: CartState;
   rw: WishState;
+  notification: NotificationState;
 }
