@@ -44,6 +44,11 @@ function ProductCardElement(props: ProductCardElementProps) {
             variant="top"
             src={slidePro.src}
           />
+          {slidePro.discountRate > 0 && (
+            <div className="discount-badge position-absolute top-0 start-0 m-3 px-2 py-1 bg-danger text-white fw-bold rounded shadow-sm" style={{ zIndex: 1, fontSize: '0.85rem' }}>
+              -{slidePro.discountRate}%
+            </div>
+          )}
         </Link>
         <ButtonGroup className="btnGroup d-flex justify-content-center mb-3 position-absolute">
           <Button
@@ -82,9 +87,20 @@ function ProductCardElement(props: ProductCardElementProps) {
           <div className="d-flex justify-content-between align-items-center mt-2">
             <div className="d-flex flex-column align-items-start">
               <span className="badge bg-secondary mb-1">{slidePro.category}</span>
-              <Card.Text className="price-new mb-0 fw-bold">
-                {slidePro.price}$
-              </Card.Text>
+              {slidePro.discountRate > 0 ? (
+                <div className="d-flex align-items-center gap-2">
+                  <span className="price-old text-muted text-decoration-line-through small">
+                    {slidePro.price}$
+                  </span>
+                  <Card.Text className="price-new mb-0 fw-bold text-danger">
+                    {(slidePro.price * (1 - slidePro.discountRate / 100)).toFixed(2)}$
+                  </Card.Text>
+                </div>
+              ) : (
+                <Card.Text className="price-new mb-0 fw-bold">
+                  {slidePro.price}$
+                </Card.Text>
+              )}
             </div>
             <ReactStars
               count={5}

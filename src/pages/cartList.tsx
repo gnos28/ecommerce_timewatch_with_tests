@@ -19,7 +19,10 @@ function CartListPage(props: any) {
     let maxDays = 0;
 
     cart.forEach((item: CartItem) => {
-      price += item.qty * item.price;
+      const itemPrice = item.discountRate > 0 
+        ? item.price * (1 - item.discountRate / 100) 
+        : item.price;
+      price += item.qty * itemPrice;
       if (item.deliveryDays > maxDays) maxDays = item.deliveryDays;
     });
 

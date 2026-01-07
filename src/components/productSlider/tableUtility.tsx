@@ -57,7 +57,16 @@ function ProductTrElement(props) {
         </Link>
         <div className="small text-muted">{product.category}</div>
       </td>
-      <td className="text-center">{product.price}$</td>
+      <td className="text-center text-nowrap">
+        {product.discountRate > 0 ? (
+          <div>
+            <div className="text-muted text-decoration-line-through small">{product.price.toFixed(2)}$</div>
+            <div className="text-danger fw-bold">{(product.price * (1 - product.discountRate / 100)).toFixed(2)}$</div>
+          </div>
+        ) : (
+          <div>{product.price.toFixed(2)}$</div>
+        )}
+      </td>
       {!isWish ? (
         <td style={{ width: '100px' }}>
           <Form.Control
@@ -71,7 +80,12 @@ function ProductTrElement(props) {
         </td>
       ) : null}
       {!isWish ? (
-        <td className="text-center fw-bold">{(inputQty * product.price).toFixed(2)}$</td>
+        <td className="text-center fw-bold">
+          {product.discountRate > 0 
+            ? (inputQty * product.price * (1 - product.discountRate / 100)).toFixed(2)
+            : (inputQty * product.price).toFixed(2)
+          }$
+        </td>
       ) : null}
       <td className="text-center">
         {!isCart ? (
