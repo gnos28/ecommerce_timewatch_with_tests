@@ -11,6 +11,10 @@ export interface Product {
   category: string;
   gender: string;
   deliveryDays: number;
+  discountRate: number;
+  addedDate: string;
+  isSpecial: boolean;
+  salesCount: number;
 }
 
 export interface CartItem extends Product {
