@@ -9,7 +9,7 @@ const specialPro = [
   {
     id: 1,
     src: product1,
-    name: "product1",
+    name: "Classic Heritage",
     price: 300,
     rating: 5,
     maxQuantity: 10,
@@ -20,7 +20,7 @@ const specialPro = [
   {
     id: 2,
     src: product2,
-    name: "product2",
+    name: "Oceanic Pro",
     price: 400,
     rating: 5,
     maxQuantity: 2,
