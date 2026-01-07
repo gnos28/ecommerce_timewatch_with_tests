@@ -12,7 +12,7 @@ const latestPro = [
   {
     id: 1,
     src: product1,
-    name: "product1",
+    name: "Classic Heritage",
     price: 300,
     rating: 2.5,
     maxQuantity: 10,
@@ -23,7 +23,7 @@ const latestPro = [
   {
     id: 2,
     src: product2,
-    name: "product2",
+    name: "Oceanic Pro",
     price: 400,
     rating: 5,
     maxQuantity: 2,
@@ -34,7 +34,7 @@ const latestPro = [
   {
     id: 3,
     src: product3,
-    name: "product3",
+    name: "Silver Mist",
     price: 370,
     rating: 4,
     maxQuantity: 10,
@@ -45,7 +45,7 @@ const latestPro = [
   {
     id: 4,
     src: product4,
-    name: "product4",
+    name: "Night Stealth",
     price: 500,
     rating: 5,
     maxQuantity: 10,
@@ -56,7 +56,7 @@ const latestPro = [
   {
     id: 5,
     src: product5,
-    name: "product5",
+    name: "Rose Gold Dream",
     price: 250,
     rating: 3.5,
     maxQuantity: 10,
