@@ -1,5 +1,6 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
+import luxuryGold from "../images/luxury_gold.png";
 import "./About.css";
 
 const About: React.FC = () => {
@@ -15,7 +16,7 @@ const About: React.FC = () => {
             </p>
           </Col>
           <Col md={6}>
-            <img src="https://images.unsplash.com/photo-1542491595-3015cbbfe62c?auto=format&fit=crop&q=80&w=800" alt="Watch workbench" className="img-fluid rounded shadow" />
+            <img src={luxuryGold} alt="Watch workbench" className="img-fluid rounded shadow" />
           </Col>
         </Row>
       </Container>
