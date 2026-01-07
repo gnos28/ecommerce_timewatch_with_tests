@@ -1,0 +1,1430 @@
+[36m13:52:52 (709212) DEBUG ConfigReader[39m Loading config from stryker.config.json
+[36m13:52:52 (709212) DEBUG ConfigReader[39m Loaded config: {
+  "$schema": "https://schema.stryker-mutator.io/stryker-config.schema.json",
+  "packageManager": "npm",
+  "reporters": [
+    "html",
+    "clear-text",
+    "progress"
+  ],
+  "testRunner": "jest",
+  "coverageAnalysis": "perTest",
+  "jest": {
+    "projectType": "create-react-app",
+    "config": {
+      "testPathPattern": "src/services/productFilters.test.ts"
+    }
+  },
+  "mutate": [
+    "src/services/productFilters.ts"
+  ],
+  "logLevel": "debug",
+  "allowConsoleColors": true,
+  "checkers": [],
+  "checkerNodeArgs": [],
+  "commandRunner": {
+    "command": "npm test"
+  },
+  "clearTextReporter": {
+    "allowColor": true,
+    "allowEmojis": false,
+    "logTests": true,
+    "maxTestsToLog": 3,
+    "reportTests": true,
+    "reportMutants": true,
+    "reportScoreTable": true,
+    "skipFull": false
+  },
+  "dashboard": {
+    "baseUrl": "https://dashboard.stryker-mutator.io/api/reports",
+    "reportType": "full"
+  },
+  "dryRunOnly": false,
+  "eventReporter": {
+    "baseDir": "reports/mutation/events"
+  },
+  "ignorePatterns": [],
+  "ignoreStatic": false,
+  "incremental": false,
+  "incrementalFile": "reports/stryker-incremental.json",
+  "force": false,
+  "fileLogLevel": "off",
+  "inPlace": false,
+  "maxConcurrentTestRunners": 9007199254740991,
+  "maxTestRunnerReuse": 0,
+  "mutator": {
+    "plugins": null,
+    "excludedMutations": []
+  },
+  "plugins": [
+    "@stryker-mutator/*"
+  ],
+  "appendPlugins": [],
+  "htmlReporter": {
+    "fileName": "reports/mutation/mutation.html"
+  },
+  "jsonReporter": {
+    "fileName": "reports/mutation/mutation.json"
+  },
+  "disableTypeChecks": true,
+  "symlinkNodeModules": true,
+  "tempDirName": ".stryker-tmp",
+  "cleanTempDir": true,
+  "testRunnerNodeArgs": [],
+  "thresholds": {
+    "high": 80,
+    "low": 60,
+    "break": null
+  },
+  "timeoutFactor": 1.5,
+  "timeoutMS": 5000,
+  "dryRunTimeoutMinutes": 5,
+  "tsconfigFile": "tsconfig.json",
+  "warnings": true,
+  "disableBail": false,
+  "allowEmpty": false,
+  "ignorers": []
+}
+[36m13:52:52 (709212) DEBUG PluginLoader[39m Loading @stryker-mutator/* from /mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator
+[36m13:52:52 (709212) DEBUG PluginLoader[39m Loading plugin "@stryker-mutator/jest-runner" (matched with expression @stryker-mutator/*)
+[36m13:52:52 (709212) DEBUG PluginLoader[39m Loading plugin "@stryker-mutator/typescript-checker" (matched with expression @stryker-mutator/*)
+[36m13:52:52 (709212) DEBUG PluginLoader[39m Loading plugin @stryker-mutator/jest-runner
+[36m13:52:52 (709212) DEBUG PluginLoader[39m Loading plugin @stryker-mutator/typescript-checker
+[36m13:52:52 (709212) DEBUG PluginLoader[39m Loading plugin file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/instrumenter/dist/src/frameworks/index.js
+[36m13:52:52 (709212) DEBUG PluginLoader[39m Loading plugin file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/core/dist/src/reporters/index.js
+[36m13:52:53 (709212) DEBUG MetaSchemaBuilder[39m Contributing 2 schemas from plugins to options validation.
+[32m13:52:53 (709212) INFO ProjectReader[39m Found 1 of 221 file(s) to be mutated.
+[36m13:52:53 (709212) DEBUG ProjectReader[39m All input files: [
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.gitignore",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.vscode/settings.json",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/README.md",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/asset-manifest.json",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/favicon.ico",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/index.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/logo192.png",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/logo512.png",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/manifest.json",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/robots.txt",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/css/2.dc3f1d08.chunk.css",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/css/2.dc3f1d08.chunk.css.map",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/css/main.22388ff2.chunk.css",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/css/main.22388ff2.chunk.css.map",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/js/2.cd148ad0.chunk.js",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/js/2.cd148ad0.chunk.js.LICENSE.txt",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/js/2.cd148ad0.chunk.js.map",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/js/3.1673ddd9.chunk.js",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/js/3.1673ddd9.chunk.js.map",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/js/main.b47a788a.chunk.js",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/js/main.b47a788a.chunk.js.map",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/js/runtime-main.6b9b840a.js",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/js/runtime-main.6b9b840a.js.map",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/media/Main-Banner1.25b9a4fa.jpg",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/media/Main-Banner2.bbcbcd8d.jpg",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/media/Main-Banner3.f01a2845.jpg",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/media/brand4.5dc7083d.png",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/media/diamond_luxury.7d2e5afb.png",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/media/leather_strap.ff301290.png",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/media/luxury_gold.845dd3bc.png",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/media/product1.f3ca44f2.jpg",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/media/product2.678d303c.jpg",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/media/product3.2e5fe3fa.jpg",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/media/product7.f6c5f820.jpg",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/media/product8.737a7e4d.jpg",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/media/revicons.57fd05d4.ttf",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/media/revicons.a77de540.eot",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/media/revicons.e8746a62.woff",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/media/sport_digital.f1529392.png",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/media/subbanner1.1f185e84.jpg",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/media/subbanner2.60b15b0a.jpg",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/media/subbanner3.b94a28bf.jpg",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/media/testimonial.00ef536d.jpg",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/media/watch_box.825907e9.png",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/build/static/media/women_silver.276f3624.png",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/clover.xml",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/coverage-final.json",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/base.css",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/block-navigation.js",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/favicon.png",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/index.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/prettify.css",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/prettify.js",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/sort-arrow-sprite.png",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/sorter.js",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/App.tsx.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/components/LocalSubscribeCard/index.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/components/LocalSubscribeCard/index.tsx.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/components/MainSlider/index.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/components/MainSlider/index.tsx.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/components/SuccessModal.tsx.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/components/brandsLogo/index.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/components/brandsLogo/index.tsx.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/components/classifications/index.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/components/classifications/index.tsx.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/components/clientCarousel/index.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/components/clientCarousel/index.tsx.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/components/footer/index.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/components/footer/index.tsx.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/components/footer/style.ts.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/components/index.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/components/navbar/index.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/components/navbar/index.tsx.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/components/productSlider/index.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/components/productSlider/index.tsx.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/components/productSlider/tableUtility.tsx.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/components/productSlider/utility.tsx.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/components/productSliderTabs/index.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/components/productSliderTabs/index.tsx.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/components/topHeader/index.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/components/topHeader/index.tsx.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/config.ts.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/index.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/pages/About.tsx.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/pages/Contact.tsx.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/pages/cartList.tsx.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/pages/currentProduct.tsx.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/pages/home.tsx.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/pages/index.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/pages/wishList.tsx.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/redux/index.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/redux/reducers/cart-actios.ts.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/redux/reducers/cart-reducer.ts.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/redux/reducers/cart-types.ts.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/redux/reducers/index.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/redux/reducers/notificationReducer.ts.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/redux/reducers/wish.ts.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/redux/store.ts.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/services/brandsLogo.ts.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/services/brandsResponsive.ts.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/services/index.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/services/productFilters.ts.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/services/productFunctions/index.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/services/productFunctions/produuctFunctions.ts.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/services/responsive.ts.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/services/watches.ts.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov-report/src/types.ts.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/coverage/lcov.info",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/package-lock.json",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/package.json",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/public/favicon.ico",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/public/index.html",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/public/logo192.png",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/public/logo512.png",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/public/manifest.json",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/public/robots.txt",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/recoil/atom.js",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/redux/reducers/cart.js",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/redux/reducers/cartCounter.js",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/redux/reducers/cartTotal.js",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/redux/reducers/wish.js",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/redux/reducers/wishCounter.js",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/redux/store.js",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/App.css",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/App.test.tsx",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/App.tsx",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/components/LocalSubscribeCard/index.tsx",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/components/MainSlider/index.tsx",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/components/MainSlider/style.css",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/components/SuccessModal.css",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/components/SuccessModal.tsx",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/components/brandsLogo/index.tsx",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/components/brandsLogo/style.css",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/components/classifications/index.tsx",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/components/classifications/style.css",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/components/clientCarousel/index.tsx",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/components/clientCarousel/style.css",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/components/footer/index.tsx",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/components/footer/style.ts",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/components/navbar/index.tsx",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/components/navbar/style.css",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/components/productSlider/index.tsx",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/components/productSlider/style.css",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/components/productSlider/tableUtility.tsx",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/components/productSlider/utility.tsx",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/components/productSliderTabs/index.test.tsx",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/components/productSliderTabs/index.tsx",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/components/productSliderTabs/style.css",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/components/topHeader/index.tsx",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/config.ts",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/e2e/cart.test.ts",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/e2e/wishlist.test.ts",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/images/Main-Banner1.jpg",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/images/Main-Banner2.jpg",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/images/Main-Banner3.jpg",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/images/brand1.png",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/images/brand2.png",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/images/brand3.png",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/images/brand4.png",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/images/brand5.png",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/images/brand6.png",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/images/brand7.png",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/images/brand8.png",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/images/brand9.png",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/images/diamond_luxury.png",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/images/leather_strap.png",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/images/logo.png",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/images/luxury_gold.png",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/images/product1.jpg",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/images/product2.jpg",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/images/product3.jpg",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/images/product7.jpg",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/images/product8.jpg",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/images/sport_digital.png",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/images/subbanner1.jpg",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/images/subbanner2.jpg",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/images/subbanner3.jpg",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/images/t1.jpg",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/images/t2.jpg",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/images/t3.jpg",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/images/testimonial.jpg",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/images/watch_box.png",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/images/women_silver.png",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/index.css",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/index.tsx",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/logo.png",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/pages/About.css",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/pages/About.tsx",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/pages/Contact.tsx",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/pages/cartList.test.tsx",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/pages/cartList.tsx",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/pages/currentProduct.tsx",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/pages/home.tsx",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/pages/style.css",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/pages/wishList.tsx",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/react-app-env.d.ts",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/redux/reducers/cart-actios.ts",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/redux/reducers/cart-reducer.test.ts",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/redux/reducers/cart-reducer.ts",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/redux/reducers/cart-types.ts",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/redux/reducers/notificationReducer.test.ts",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/redux/reducers/notificationReducer.ts",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/redux/reducers/wish.test.ts",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/redux/reducers/wish.ts",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/redux/store.ts",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/reportWebVitals.ts",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/services/brandsLogo.ts",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/services/brandsResponsive.ts",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/services/productFilters.test.ts",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/services/productFilters.ts",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/services/productFunctions/produuctFunctions.ts",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/services/responsive.ts",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/services/watches.ts",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/setupTests.ts",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/style.css",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/types.ts",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/stryker.config.json",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/stryker_debug.txt",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/test_failure.txt",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/test_output.txt",
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/tsconfig.json"
+]
+[36m13:52:53 (709212) DEBUG ProjectReader[39m Files to mutate: [
+  "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/src/services/productFilters.ts"
+]
+[36m13:52:53 (709212) DEBUG TemporaryDirectory[39m Using temp directory "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.stryker-tmp/sandbox-dEDEZG"
+[36m13:52:53 (709212) DEBUG Instrumenter[39m Instrumenting 1 source files with mutants
+[36m13:52:53 (709212) DEBUG Instrumenter[39m Instrumented src/services/productFilters.ts (27 mutant(s))
+[32m13:52:53 (709212) INFO Instrumenter[39m Instrumented 1 source file(s) with 27 mutant(s)
+[36m13:52:53 (709212) DEBUG TSConfigPreprocessor[39m Rewriting file ProjectFile {
+  fs: [FileSystem],
+  name: '/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/tsconfig.json',
+  mutate: false
+}
+[32m13:52:53 (709212) INFO ConcurrencyTokenProvider[39m Creating 19 test runner process(es).
+[36m13:52:53 (709212) DEBUG ChildProcessProxy[39m Started CheckerWorker in worker process 0 with pid 709236 
+[36m13:52:53 (709236) DEBUG PluginLoader[39m Loading plugin @stryker-mutator/jest-runner
+[36m13:52:53 (709236) DEBUG PluginLoader[39m Loading plugin @stryker-mutator/typescript-checker
+[36m13:52:53 (709236) DEBUG PluginLoader[39m Loading plugin file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/instrumenter/dist/src/frameworks/index.js
+[36m13:52:53 (709236) DEBUG PluginLoader[39m Loading plugin file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/core/dist/src/reporters/index.js
+[36m13:52:54 (709212) DEBUG Sandbox[39m Creating a sandbox for files in /mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.stryker-tmp/sandbox-dEDEZG
+[36m13:52:54 (709212) DEBUG Sandbox[39m Start symlink node_modules
+[36m13:52:54 (709212) DEBUG Sandbox[39m Create symlink from /mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules to /mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.stryker-tmp/sandbox-dEDEZG/node_modules
+[32m13:52:54 (709212) INFO BroadcastReporter[39m Detected that current console does not support the "progress" reporter, downgrading to "progress-append-only" reporter
+[36m13:52:54 (709212) DEBUG BroadcastReporter[39m Broadcasting to reporters ["html","clear-text","progress-append-only"]
+[36m13:52:54 (709212) DEBUG ChildProcessProxy[39m Started ChildProcessTestRunnerWorker in worker process 0 with pid 709258 
+[36m13:52:54 (709212) DEBUG ChildProcessProxy[39m Started ChildProcessTestRunnerWorker in worker process 1 with pid 709259 
+[36m13:52:54 (709259) DEBUG PluginLoader[39m Loading plugin @stryker-mutator/jest-runner
+[36m13:52:54 (709259) DEBUG PluginLoader[39m Loading plugin @stryker-mutator/typescript-checker
+[36m13:52:54 (709259) DEBUG PluginLoader[39m Loading plugin file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/instrumenter/dist/src/frameworks/index.js
+[36m13:52:54 (709259) DEBUG PluginLoader[39m Loading plugin file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/core/dist/src/reporters/index.js
+[36m13:52:54 (709258) DEBUG PluginLoader[39m Loading plugin @stryker-mutator/jest-runner
+[36m13:52:54 (709258) DEBUG PluginLoader[39m Loading plugin @stryker-mutator/typescript-checker
+[36m13:52:54 (709258) DEBUG PluginLoader[39m Loading plugin file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/instrumenter/dist/src/frameworks/index.js
+[36m13:52:54 (709258) DEBUG PluginLoader[39m Loading plugin file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/core/dist/src/reporters/index.js
+[36m13:52:55 (709258) DEBUG ChildProcessProxyWorker[39m Changing current working directory for this process to /mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.stryker-tmp/sandbox-dEDEZG
+[36m13:52:55 (709259) DEBUG ChildProcessProxyWorker[39m Changing current working directory for this process to /mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.stryker-tmp/sandbox-dEDEZG
+[36m13:52:55 (709258) DEBUG jestTestAdapterFactory[39m Detected Jest version 26.6.3
+[36m13:52:55 (709259) DEBUG jestTestAdapterFactory[39m Detected Jest version 26.6.3
+[36m13:52:55 (709258) DEBUG JestTestRunner[39m Running jest with --findRelatedTests flag. Set jest.enableFindRelatedTests to false to run all tests on every mutant.
+[36m13:52:55 (709259) DEBUG JestTestRunner[39m Running jest with --findRelatedTests flag. Set jest.enableFindRelatedTests to false to run all tests on every mutant.
+[36m13:52:55 (709258) DEBUG JestTestRunner[39m Merging file-based config {
+  "roots": [
+    "<rootDir>/src"
+  ],
+  "collectCoverageFrom": [
+    "src/**/*.{js,jsx,ts,tsx}",
+    "!src/**/*.d.ts"
+  ],
+  "setupFiles": [
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-app-polyfill/jsdom.js"
+  ],
+  "setupFilesAfterEnv": [
+    "<rootDir>/src/setupTests.ts"
+  ],
+  "testMatch": [
+    "<rootDir>/src/**/__tests__/**/*.{js,jsx,ts,tsx}",
+    "<rootDir>/src/**/*.{spec,test}.{js,jsx,ts,tsx}"
+  ],
+  "testEnvironment": "jsdom",
+  "testRunner": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-circus/runner.js",
+  "transform": {
+    "^.+\\.(js|jsx|mjs|cjs|ts|tsx)$": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/babelTransform.js",
+    "^.+\\.css$": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/cssTransform.js",
+    "^(?!.*\\.(js|jsx|mjs|cjs|ts|tsx|css|json)$)": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/fileTransform.js"
+  },
+  "transformIgnorePatterns": [
+    "[/\\\\]node_modules[/\\\\].+\\.(js|jsx|mjs|cjs|ts|tsx)$",
+    "^.+\\.module\\.(css|sass|scss)$"
+  ],
+  "modulePaths": [],
+  "moduleNameMapper": {
+    "^react-native$": "react-native-web",
+    "^.+\\.module\\.(css|sass|scss)$": "identity-obj-proxy"
+  },
+  "moduleFileExtensions": [
+    "web.js",
+    "js",
+    "web.ts",
+    "ts",
+    "web.tsx",
+    "tsx",
+    "json",
+    "web.jsx",
+    "jsx",
+    "node"
+  ],
+  "watchPlugins": [
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-watch-typeahead/filename.js",
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-watch-typeahead/testname.js"
+  ],
+  "resetMocks": true,
+  "rootDir": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.stryker-tmp/sandbox-dEDEZG"
+}
+      with custom config {
+  "testPathPattern": "src/services/productFilters.test.ts"
+}
+      and default (internal) stryker config {
+  "collectCoverage": false,
+  "verbose": false,
+  "notify": false,
+  "bail": false,
+  "reporters": []
+}
+[32m13:52:55 (709212) INFO DryRunExecutor[39m Starting initial test run (jest test runner with "perTest" coverage analysis). This may take a while.
+[36m13:52:55 (709212) DEBUG DryRunExecutor[39m Using timeout of 300000 ms.
+[36m13:52:55 (709212) DEBUG TimeoutDecorator[39m Starting timeout timer (300000 ms) for a test run
+[36m13:52:55 (709212) DEBUG ChildProcessProxy[39m Started ChildProcessTestRunnerWorker in worker process 2 with pid 709287 
+[36m13:52:55 (709259) DEBUG JestTestRunner[39m Merging file-based config {
+  "roots": [
+    "<rootDir>/src"
+  ],
+  "collectCoverageFrom": [
+    "src/**/*.{js,jsx,ts,tsx}",
+    "!src/**/*.d.ts"
+  ],
+  "setupFiles": [
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-app-polyfill/jsdom.js"
+  ],
+  "setupFilesAfterEnv": [
+    "<rootDir>/src/setupTests.ts"
+  ],
+  "testMatch": [
+    "<rootDir>/src/**/__tests__/**/*.{js,jsx,ts,tsx}",
+    "<rootDir>/src/**/*.{spec,test}.{js,jsx,ts,tsx}"
+  ],
+  "testEnvironment": "jsdom",
+  "testRunner": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-circus/runner.js",
+  "transform": {
+    "^.+\\.(js|jsx|mjs|cjs|ts|tsx)$": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/babelTransform.js",
+    "^.+\\.css$": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/cssTransform.js",
+    "^(?!.*\\.(js|jsx|mjs|cjs|ts|tsx|css|json)$)": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/fileTransform.js"
+  },
+  "transformIgnorePatterns": [
+    "[/\\\\]node_modules[/\\\\].+\\.(js|jsx|mjs|cjs|ts|tsx)$",
+    "^.+\\.module\\.(css|sass|scss)$"
+  ],
+  "modulePaths": [],
+  "moduleNameMapper": {
+    "^react-native$": "react-native-web",
+    "^.+\\.module\\.(css|sass|scss)$": "identity-obj-proxy"
+  },
+  "moduleFileExtensions": [
+    "web.js",
+    "js",
+    "web.ts",
+    "ts",
+    "web.tsx",
+    "tsx",
+    "json",
+    "web.jsx",
+    "jsx",
+    "node"
+  ],
+  "watchPlugins": [
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-watch-typeahead/filename.js",
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-watch-typeahead/testname.js"
+  ],
+  "resetMocks": true,
+  "rootDir": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.stryker-tmp/sandbox-dEDEZG"
+}
+      with custom config {
+  "testPathPattern": "src/services/productFilters.test.ts"
+}
+      and default (internal) stryker config {
+  "collectCoverage": false,
+  "verbose": false,
+  "notify": false,
+  "bail": false,
+  "reporters": []
+}
+[36m13:52:55 (709212) DEBUG ChildProcessProxy[39m Started ChildProcessTestRunnerWorker in worker process 3 with pid 709288 
+[36m13:52:55 (709288) DEBUG PluginLoader[39m Loading plugin @stryker-mutator/jest-runner
+[36m13:52:55 (709288) DEBUG PluginLoader[39m Loading plugin @stryker-mutator/typescript-checker
+[36m13:52:55 (709288) DEBUG PluginLoader[39m Loading plugin file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/instrumenter/dist/src/frameworks/index.js
+[36m13:52:55 (709288) DEBUG PluginLoader[39m Loading plugin file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/core/dist/src/reporters/index.js
+[36m13:52:55 (709287) DEBUG PluginLoader[39m Loading plugin @stryker-mutator/jest-runner
+[36m13:52:55 (709287) DEBUG PluginLoader[39m Loading plugin @stryker-mutator/typescript-checker
+[36m13:52:55 (709287) DEBUG PluginLoader[39m Loading plugin file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/instrumenter/dist/src/frameworks/index.js
+[36m13:52:55 (709287) DEBUG PluginLoader[39m Loading plugin file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/core/dist/src/reporters/index.js
+[36m13:52:55 (709288) DEBUG ChildProcessProxyWorker[39m Changing current working directory for this process to /mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.stryker-tmp/sandbox-dEDEZG
+[36m13:52:55 (709287) DEBUG ChildProcessProxyWorker[39m Changing current working directory for this process to /mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.stryker-tmp/sandbox-dEDEZG
+[36m13:52:55 (709288) DEBUG jestTestAdapterFactory[39m Detected Jest version 26.6.3
+[36m13:52:55 (709288) DEBUG JestTestRunner[39m Running jest with --findRelatedTests flag. Set jest.enableFindRelatedTests to false to run all tests on every mutant.
+[36m13:52:55 (709287) DEBUG jestTestAdapterFactory[39m Detected Jest version 26.6.3
+[36m13:52:55 (709287) DEBUG JestTestRunner[39m Running jest with --findRelatedTests flag. Set jest.enableFindRelatedTests to false to run all tests on every mutant.
+[36m13:52:55 (709288) DEBUG JestTestRunner[39m Merging file-based config {
+  "roots": [
+    "<rootDir>/src"
+  ],
+  "collectCoverageFrom": [
+    "src/**/*.{js,jsx,ts,tsx}",
+    "!src/**/*.d.ts"
+  ],
+  "setupFiles": [
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-app-polyfill/jsdom.js"
+  ],
+  "setupFilesAfterEnv": [
+    "<rootDir>/src/setupTests.ts"
+  ],
+  "testMatch": [
+    "<rootDir>/src/**/__tests__/**/*.{js,jsx,ts,tsx}",
+    "<rootDir>/src/**/*.{spec,test}.{js,jsx,ts,tsx}"
+  ],
+  "testEnvironment": "jsdom",
+  "testRunner": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-circus/runner.js",
+  "transform": {
+    "^.+\\.(js|jsx|mjs|cjs|ts|tsx)$": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/babelTransform.js",
+    "^.+\\.css$": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/cssTransform.js",
+    "^(?!.*\\.(js|jsx|mjs|cjs|ts|tsx|css|json)$)": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/fileTransform.js"
+  },
+  "transformIgnorePatterns": [
+    "[/\\\\]node_modules[/\\\\].+\\.(js|jsx|mjs|cjs|ts|tsx)$",
+    "^.+\\.module\\.(css|sass|scss)$"
+  ],
+  "modulePaths": [],
+  "moduleNameMapper": {
+    "^react-native$": "react-native-web",
+    "^.+\\.module\\.(css|sass|scss)$": "identity-obj-proxy"
+  },
+  "moduleFileExtensions": [
+    "web.js",
+    "js",
+    "web.ts",
+    "ts",
+    "web.tsx",
+    "tsx",
+    "json",
+    "web.jsx",
+    "jsx",
+    "node"
+  ],
+  "watchPlugins": [
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-watch-typeahead/filename.js",
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-watch-typeahead/testname.js"
+  ],
+  "resetMocks": true,
+  "rootDir": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.stryker-tmp/sandbox-dEDEZG"
+}
+      with custom config {
+  "testPathPattern": "src/services/productFilters.test.ts"
+}
+      and default (internal) stryker config {
+  "collectCoverage": false,
+  "verbose": false,
+  "notify": false,
+  "bail": false,
+  "reporters": []
+}
+[36m13:52:55 (709212) DEBUG ChildProcessProxy[39m Started ChildProcessTestRunnerWorker in worker process 4 with pid 709314 
+[36m13:52:55 (709287) DEBUG JestTestRunner[39m Merging file-based config {
+  "roots": [
+    "<rootDir>/src"
+  ],
+  "collectCoverageFrom": [
+    "src/**/*.{js,jsx,ts,tsx}",
+    "!src/**/*.d.ts"
+  ],
+  "setupFiles": [
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-app-polyfill/jsdom.js"
+  ],
+  "setupFilesAfterEnv": [
+    "<rootDir>/src/setupTests.ts"
+  ],
+  "testMatch": [
+    "<rootDir>/src/**/__tests__/**/*.{js,jsx,ts,tsx}",
+    "<rootDir>/src/**/*.{spec,test}.{js,jsx,ts,tsx}"
+  ],
+  "testEnvironment": "jsdom",
+  "testRunner": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-circus/runner.js",
+  "transform": {
+    "^.+\\.(js|jsx|mjs|cjs|ts|tsx)$": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/babelTransform.js",
+    "^.+\\.css$": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/cssTransform.js",
+    "^(?!.*\\.(js|jsx|mjs|cjs|ts|tsx|css|json)$)": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/fileTransform.js"
+  },
+  "transformIgnorePatterns": [
+    "[/\\\\]node_modules[/\\\\].+\\.(js|jsx|mjs|cjs|ts|tsx)$",
+    "^.+\\.module\\.(css|sass|scss)$"
+  ],
+  "modulePaths": [],
+  "moduleNameMapper": {
+    "^react-native$": "react-native-web",
+    "^.+\\.module\\.(css|sass|scss)$": "identity-obj-proxy"
+  },
+  "moduleFileExtensions": [
+    "web.js",
+    "js",
+    "web.ts",
+    "ts",
+    "web.tsx",
+    "tsx",
+    "json",
+    "web.jsx",
+    "jsx",
+    "node"
+  ],
+  "watchPlugins": [
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-watch-typeahead/filename.js",
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-watch-typeahead/testname.js"
+  ],
+  "resetMocks": true,
+  "rootDir": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.stryker-tmp/sandbox-dEDEZG"
+}
+      with custom config {
+  "testPathPattern": "src/services/productFilters.test.ts"
+}
+      and default (internal) stryker config {
+  "collectCoverage": false,
+  "verbose": false,
+  "notify": false,
+  "bail": false,
+  "reporters": []
+}
+[36m13:52:55 (709212) DEBUG ChildProcessProxy[39m Started ChildProcessTestRunnerWorker in worker process 5 with pid 709320 
+[36m13:52:56 (709320) DEBUG PluginLoader[39m Loading plugin @stryker-mutator/jest-runner
+[36m13:52:56 (709320) DEBUG PluginLoader[39m Loading plugin @stryker-mutator/typescript-checker
+[36m13:52:56 (709314) DEBUG PluginLoader[39m Loading plugin @stryker-mutator/jest-runner
+[36m13:52:56 (709320) DEBUG PluginLoader[39m Loading plugin file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/instrumenter/dist/src/frameworks/index.js
+[36m13:52:56 (709320) DEBUG PluginLoader[39m Loading plugin file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/core/dist/src/reporters/index.js
+[36m13:52:56 (709314) DEBUG PluginLoader[39m Loading plugin @stryker-mutator/typescript-checker
+[36m13:52:56 (709314) DEBUG PluginLoader[39m Loading plugin file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/instrumenter/dist/src/frameworks/index.js
+[36m13:52:56 (709314) DEBUG PluginLoader[39m Loading plugin file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/core/dist/src/reporters/index.js
+[36m13:52:56 (709320) DEBUG ChildProcessProxyWorker[39m Changing current working directory for this process to /mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.stryker-tmp/sandbox-dEDEZG
+[36m13:52:56 (709320) DEBUG jestTestAdapterFactory[39m Detected Jest version 26.6.3
+[36m13:52:56 (709314) DEBUG ChildProcessProxyWorker[39m Changing current working directory for this process to /mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.stryker-tmp/sandbox-dEDEZG
+[36m13:52:56 (709320) DEBUG JestTestRunner[39m Running jest with --findRelatedTests flag. Set jest.enableFindRelatedTests to false to run all tests on every mutant.
+[36m13:52:56 (709314) DEBUG jestTestAdapterFactory[39m Detected Jest version 26.6.3
+[36m13:52:56 (709314) DEBUG JestTestRunner[39m Running jest with --findRelatedTests flag. Set jest.enableFindRelatedTests to false to run all tests on every mutant.
+[36m13:52:56 (709320) DEBUG JestTestRunner[39m Merging file-based config {
+  "roots": [
+    "<rootDir>/src"
+  ],
+  "collectCoverageFrom": [
+    "src/**/*.{js,jsx,ts,tsx}",
+    "!src/**/*.d.ts"
+  ],
+  "setupFiles": [
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-app-polyfill/jsdom.js"
+  ],
+  "setupFilesAfterEnv": [
+    "<rootDir>/src/setupTests.ts"
+  ],
+  "testMatch": [
+    "<rootDir>/src/**/__tests__/**/*.{js,jsx,ts,tsx}",
+    "<rootDir>/src/**/*.{spec,test}.{js,jsx,ts,tsx}"
+  ],
+  "testEnvironment": "jsdom",
+  "testRunner": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-circus/runner.js",
+  "transform": {
+    "^.+\\.(js|jsx|mjs|cjs|ts|tsx)$": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/babelTransform.js",
+    "^.+\\.css$": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/cssTransform.js",
+    "^(?!.*\\.(js|jsx|mjs|cjs|ts|tsx|css|json)$)": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/fileTransform.js"
+  },
+  "transformIgnorePatterns": [
+    "[/\\\\]node_modules[/\\\\].+\\.(js|jsx|mjs|cjs|ts|tsx)$",
+    "^.+\\.module\\.(css|sass|scss)$"
+  ],
+  "modulePaths": [],
+  "moduleNameMapper": {
+    "^react-native$": "react-native-web",
+    "^.+\\.module\\.(css|sass|scss)$": "identity-obj-proxy"
+  },
+  "moduleFileExtensions": [
+    "web.js",
+    "js",
+    "web.ts",
+    "ts",
+    "web.tsx",
+    "tsx",
+    "json",
+    "web.jsx",
+    "jsx",
+    "node"
+  ],
+  "watchPlugins": [
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-watch-typeahead/filename.js",
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-watch-typeahead/testname.js"
+  ],
+  "resetMocks": true,
+  "rootDir": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.stryker-tmp/sandbox-dEDEZG"
+}
+      with custom config {
+  "testPathPattern": "src/services/productFilters.test.ts"
+}
+      and default (internal) stryker config {
+  "collectCoverage": false,
+  "verbose": false,
+  "notify": false,
+  "bail": false,
+  "reporters": []
+}
+[36m13:52:56 (709212) DEBUG ChildProcessProxy[39m Started ChildProcessTestRunnerWorker in worker process 6 with pid 709345 
+[36m13:52:56 (709314) DEBUG JestTestRunner[39m Merging file-based config {
+  "roots": [
+    "<rootDir>/src"
+  ],
+  "collectCoverageFrom": [
+    "src/**/*.{js,jsx,ts,tsx}",
+    "!src/**/*.d.ts"
+  ],
+  "setupFiles": [
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-app-polyfill/jsdom.js"
+  ],
+  "setupFilesAfterEnv": [
+    "<rootDir>/src/setupTests.ts"
+  ],
+  "testMatch": [
+    "<rootDir>/src/**/__tests__/**/*.{js,jsx,ts,tsx}",
+    "<rootDir>/src/**/*.{spec,test}.{js,jsx,ts,tsx}"
+  ],
+  "testEnvironment": "jsdom",
+  "testRunner": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-circus/runner.js",
+  "transform": {
+    "^.+\\.(js|jsx|mjs|cjs|ts|tsx)$": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/babelTransform.js",
+    "^.+\\.css$": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/cssTransform.js",
+    "^(?!.*\\.(js|jsx|mjs|cjs|ts|tsx|css|json)$)": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/fileTransform.js"
+  },
+  "transformIgnorePatterns": [
+    "[/\\\\]node_modules[/\\\\].+\\.(js|jsx|mjs|cjs|ts|tsx)$",
+    "^.+\\.module\\.(css|sass|scss)$"
+  ],
+  "modulePaths": [],
+  "moduleNameMapper": {
+    "^react-native$": "react-native-web",
+    "^.+\\.module\\.(css|sass|scss)$": "identity-obj-proxy"
+  },
+  "moduleFileExtensions": [
+    "web.js",
+    "js",
+    "web.ts",
+    "ts",
+    "web.tsx",
+    "tsx",
+    "json",
+    "web.jsx",
+    "jsx",
+    "node"
+  ],
+  "watchPlugins": [
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-watch-typeahead/filename.js",
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-watch-typeahead/testname.js"
+  ],
+  "resetMocks": true,
+  "rootDir": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.stryker-tmp/sandbox-dEDEZG"
+}
+      with custom config {
+  "testPathPattern": "src/services/productFilters.test.ts"
+}
+      and default (internal) stryker config {
+  "collectCoverage": false,
+  "verbose": false,
+  "notify": false,
+  "bail": false,
+  "reporters": []
+}
+[36m13:52:56 (709212) DEBUG ChildProcessProxy[39m Started ChildProcessTestRunnerWorker in worker process 7 with pid 709352 
+[36m13:52:57 (709345) DEBUG PluginLoader[39m Loading plugin @stryker-mutator/jest-runner
+[36m13:52:57 (709345) DEBUG PluginLoader[39m Loading plugin @stryker-mutator/typescript-checker
+[36m13:52:57 (709345) DEBUG PluginLoader[39m Loading plugin file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/instrumenter/dist/src/frameworks/index.js
+[36m13:52:57 (709345) DEBUG PluginLoader[39m Loading plugin file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/core/dist/src/reporters/index.js
+[36m13:52:57 (709352) DEBUG PluginLoader[39m Loading plugin @stryker-mutator/jest-runner
+[36m13:52:57 (709352) DEBUG PluginLoader[39m Loading plugin @stryker-mutator/typescript-checker
+[36m13:52:57 (709352) DEBUG PluginLoader[39m Loading plugin file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/instrumenter/dist/src/frameworks/index.js
+[36m13:52:57 (709352) DEBUG PluginLoader[39m Loading plugin file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/core/dist/src/reporters/index.js
+[36m13:52:57 (709352) DEBUG ChildProcessProxyWorker[39m Changing current working directory for this process to /mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.stryker-tmp/sandbox-dEDEZG
+[36m13:52:57 (709345) DEBUG ChildProcessProxyWorker[39m Changing current working directory for this process to /mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.stryker-tmp/sandbox-dEDEZG
+[36m13:52:57 (709352) DEBUG jestTestAdapterFactory[39m Detected Jest version 26.6.3
+[36m13:52:57 (709345) DEBUG jestTestAdapterFactory[39m Detected Jest version 26.6.3
+[36m13:52:57 (709352) DEBUG JestTestRunner[39m Running jest with --findRelatedTests flag. Set jest.enableFindRelatedTests to false to run all tests on every mutant.
+[36m13:52:57 (709345) DEBUG JestTestRunner[39m Running jest with --findRelatedTests flag. Set jest.enableFindRelatedTests to false to run all tests on every mutant.
+[36m13:52:57 (709345) DEBUG JestTestRunner[39m Merging file-based config {
+  "roots": [
+    "<rootDir>/src"
+  ],
+  "collectCoverageFrom": [
+    "src/**/*.{js,jsx,ts,tsx}",
+    "!src/**/*.d.ts"
+  ],
+  "setupFiles": [
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-app-polyfill/jsdom.js"
+  ],
+  "setupFilesAfterEnv": [
+    "<rootDir>/src/setupTests.ts"
+  ],
+  "testMatch": [
+    "<rootDir>/src/**/__tests__/**/*.{js,jsx,ts,tsx}",
+    "<rootDir>/src/**/*.{spec,test}.{js,jsx,ts,tsx}"
+  ],
+  "testEnvironment": "jsdom",
+  "testRunner": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-circus/runner.js",
+  "transform": {
+    "^.+\\.(js|jsx|mjs|cjs|ts|tsx)$": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/babelTransform.js",
+    "^.+\\.css$": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/cssTransform.js",
+    "^(?!.*\\.(js|jsx|mjs|cjs|ts|tsx|css|json)$)": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/fileTransform.js"
+  },
+  "transformIgnorePatterns": [
+    "[/\\\\]node_modules[/\\\\].+\\.(js|jsx|mjs|cjs|ts|tsx)$",
+    "^.+\\.module\\.(css|sass|scss)$"
+  ],
+  "modulePaths": [],
+  "moduleNameMapper": {
+    "^react-native$": "react-native-web",
+    "^.+\\.module\\.(css|sass|scss)$": "identity-obj-proxy"
+  },
+  "moduleFileExtensions": [
+    "web.js",
+    "js",
+    "web.ts",
+    "ts",
+    "web.tsx",
+    "tsx",
+    "json",
+    "web.jsx",
+    "jsx",
+    "node"
+  ],
+  "watchPlugins": [
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-watch-typeahead/filename.js",
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-watch-typeahead/testname.js"
+  ],
+  "resetMocks": true,
+  "rootDir": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.stryker-tmp/sandbox-dEDEZG"
+}
+      with custom config {
+  "testPathPattern": "src/services/productFilters.test.ts"
+}
+      and default (internal) stryker config {
+  "collectCoverage": false,
+  "verbose": false,
+  "notify": false,
+  "bail": false,
+  "reporters": []
+}
+[36m13:52:57 (709352) DEBUG JestTestRunner[39m Merging file-based config {
+  "roots": [
+    "<rootDir>/src"
+  ],
+  "collectCoverageFrom": [
+    "src/**/*.{js,jsx,ts,tsx}",
+    "!src/**/*.d.ts"
+  ],
+  "setupFiles": [
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-app-polyfill/jsdom.js"
+  ],
+  "setupFilesAfterEnv": [
+    "<rootDir>/src/setupTests.ts"
+  ],
+  "testMatch": [
+    "<rootDir>/src/**/__tests__/**/*.{js,jsx,ts,tsx}",
+    "<rootDir>/src/**/*.{spec,test}.{js,jsx,ts,tsx}"
+  ],
+  "testEnvironment": "jsdom",
+  "testRunner": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-circus/runner.js",
+  "transform": {
+    "^.+\\.(js|jsx|mjs|cjs|ts|tsx)$": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/babelTransform.js",
+    "^.+\\.css$": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/cssTransform.js",
+    "^(?!.*\\.(js|jsx|mjs|cjs|ts|tsx|css|json)$)": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/fileTransform.js"
+  },
+  "transformIgnorePatterns": [
+    "[/\\\\]node_modules[/\\\\].+\\.(js|jsx|mjs|cjs|ts|tsx)$",
+    "^.+\\.module\\.(css|sass|scss)$"
+  ],
+  "modulePaths": [],
+  "moduleNameMapper": {
+    "^react-native$": "react-native-web",
+    "^.+\\.module\\.(css|sass|scss)$": "identity-obj-proxy"
+  },
+  "moduleFileExtensions": [
+    "web.js",
+    "js",
+    "web.ts",
+    "ts",
+    "web.tsx",
+    "tsx",
+    "json",
+    "web.jsx",
+    "jsx",
+    "node"
+  ],
+  "watchPlugins": [
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-watch-typeahead/filename.js",
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-watch-typeahead/testname.js"
+  ],
+  "resetMocks": true,
+  "rootDir": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.stryker-tmp/sandbox-dEDEZG"
+}
+      with custom config {
+  "testPathPattern": "src/services/productFilters.test.ts"
+}
+      and default (internal) stryker config {
+  "collectCoverage": false,
+  "verbose": false,
+  "notify": false,
+  "bail": false,
+  "reporters": []
+}
+[36m13:52:57 (709212) DEBUG ChildProcessProxy[39m Started ChildProcessTestRunnerWorker in worker process 8 with pid 709367 
+[36m13:52:57 (709212) DEBUG ChildProcessProxy[39m Started ChildProcessTestRunnerWorker in worker process 9 with pid 709368 
+[36m13:52:57 (709367) DEBUG PluginLoader[39m Loading plugin @stryker-mutator/jest-runner
+[36m13:52:57 (709367) DEBUG PluginLoader[39m Loading plugin @stryker-mutator/typescript-checker
+[36m13:52:57 (709367) DEBUG PluginLoader[39m Loading plugin file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/instrumenter/dist/src/frameworks/index.js
+[36m13:52:57 (709367) DEBUG PluginLoader[39m Loading plugin file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/core/dist/src/reporters/index.js
+[36m13:52:57 (709368) DEBUG PluginLoader[39m Loading plugin @stryker-mutator/jest-runner
+[36m13:52:57 (709368) DEBUG PluginLoader[39m Loading plugin @stryker-mutator/typescript-checker
+[36m13:52:57 (709368) DEBUG PluginLoader[39m Loading plugin file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/instrumenter/dist/src/frameworks/index.js
+[36m13:52:57 (709368) DEBUG PluginLoader[39m Loading plugin file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/core/dist/src/reporters/index.js
+[36m13:52:58 (709367) DEBUG ChildProcessProxyWorker[39m Changing current working directory for this process to /mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.stryker-tmp/sandbox-dEDEZG
+[36m13:52:58 (709368) DEBUG ChildProcessProxyWorker[39m Changing current working directory for this process to /mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.stryker-tmp/sandbox-dEDEZG
+[36m13:52:58 (709367) DEBUG jestTestAdapterFactory[39m Detected Jest version 26.6.3
+[36m13:52:58 (709367) DEBUG JestTestRunner[39m Running jest with --findRelatedTests flag. Set jest.enableFindRelatedTests to false to run all tests on every mutant.
+[36m13:52:58 (709368) DEBUG jestTestAdapterFactory[39m Detected Jest version 26.6.3
+[36m13:52:58 (709368) DEBUG JestTestRunner[39m Running jest with --findRelatedTests flag. Set jest.enableFindRelatedTests to false to run all tests on every mutant.
+[36m13:52:58 (709367) DEBUG JestTestRunner[39m Merging file-based config {
+  "roots": [
+    "<rootDir>/src"
+  ],
+  "collectCoverageFrom": [
+    "src/**/*.{js,jsx,ts,tsx}",
+    "!src/**/*.d.ts"
+  ],
+  "setupFiles": [
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-app-polyfill/jsdom.js"
+  ],
+  "setupFilesAfterEnv": [
+    "<rootDir>/src/setupTests.ts"
+  ],
+  "testMatch": [
+    "<rootDir>/src/**/__tests__/**/*.{js,jsx,ts,tsx}",
+    "<rootDir>/src/**/*.{spec,test}.{js,jsx,ts,tsx}"
+  ],
+  "testEnvironment": "jsdom",
+  "testRunner": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-circus/runner.js",
+  "transform": {
+    "^.+\\.(js|jsx|mjs|cjs|ts|tsx)$": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/babelTransform.js",
+    "^.+\\.css$": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/cssTransform.js",
+    "^(?!.*\\.(js|jsx|mjs|cjs|ts|tsx|css|json)$)": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/fileTransform.js"
+  },
+  "transformIgnorePatterns": [
+    "[/\\\\]node_modules[/\\\\].+\\.(js|jsx|mjs|cjs|ts|tsx)$",
+    "^.+\\.module\\.(css|sass|scss)$"
+  ],
+  "modulePaths": [],
+  "moduleNameMapper": {
+    "^react-native$": "react-native-web",
+    "^.+\\.module\\.(css|sass|scss)$": "identity-obj-proxy"
+  },
+  "moduleFileExtensions": [
+    "web.js",
+    "js",
+    "web.ts",
+    "ts",
+    "web.tsx",
+    "tsx",
+    "json",
+    "web.jsx",
+    "jsx",
+    "node"
+  ],
+  "watchPlugins": [
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-watch-typeahead/filename.js",
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-watch-typeahead/testname.js"
+  ],
+  "resetMocks": true,
+  "rootDir": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.stryker-tmp/sandbox-dEDEZG"
+}
+      with custom config {
+  "testPathPattern": "src/services/productFilters.test.ts"
+}
+      and default (internal) stryker config {
+  "collectCoverage": false,
+  "verbose": false,
+  "notify": false,
+  "bail": false,
+  "reporters": []
+}
+[36m13:52:58 (709212) DEBUG ChildProcessProxy[39m Started ChildProcessTestRunnerWorker in worker process 10 with pid 709390 
+[36m13:52:58 (709368) DEBUG JestTestRunner[39m Merging file-based config {
+  "roots": [
+    "<rootDir>/src"
+  ],
+  "collectCoverageFrom": [
+    "src/**/*.{js,jsx,ts,tsx}",
+    "!src/**/*.d.ts"
+  ],
+  "setupFiles": [
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-app-polyfill/jsdom.js"
+  ],
+  "setupFilesAfterEnv": [
+    "<rootDir>/src/setupTests.ts"
+  ],
+  "testMatch": [
+    "<rootDir>/src/**/__tests__/**/*.{js,jsx,ts,tsx}",
+    "<rootDir>/src/**/*.{spec,test}.{js,jsx,ts,tsx}"
+  ],
+  "testEnvironment": "jsdom",
+  "testRunner": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-circus/runner.js",
+  "transform": {
+    "^.+\\.(js|jsx|mjs|cjs|ts|tsx)$": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/babelTransform.js",
+    "^.+\\.css$": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/cssTransform.js",
+    "^(?!.*\\.(js|jsx|mjs|cjs|ts|tsx|css|json)$)": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/fileTransform.js"
+  },
+  "transformIgnorePatterns": [
+    "[/\\\\]node_modules[/\\\\].+\\.(js|jsx|mjs|cjs|ts|tsx)$",
+    "^.+\\.module\\.(css|sass|scss)$"
+  ],
+  "modulePaths": [],
+  "moduleNameMapper": {
+    "^react-native$": "react-native-web",
+    "^.+\\.module\\.(css|sass|scss)$": "identity-obj-proxy"
+  },
+  "moduleFileExtensions": [
+    "web.js",
+    "js",
+    "web.ts",
+    "ts",
+    "web.tsx",
+    "tsx",
+    "json",
+    "web.jsx",
+    "jsx",
+    "node"
+  ],
+  "watchPlugins": [
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-watch-typeahead/filename.js",
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-watch-typeahead/testname.js"
+  ],
+  "resetMocks": true,
+  "rootDir": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.stryker-tmp/sandbox-dEDEZG"
+}
+      with custom config {
+  "testPathPattern": "src/services/productFilters.test.ts"
+}
+      and default (internal) stryker config {
+  "collectCoverage": false,
+  "verbose": false,
+  "notify": false,
+  "bail": false,
+  "reporters": []
+}
+[36m13:52:58 (709212) DEBUG ChildProcessProxy[39m Started ChildProcessTestRunnerWorker in worker process 11 with pid 709396 
+[36m13:52:58 (709396) DEBUG PluginLoader[39m Loading plugin @stryker-mutator/jest-runner
+[36m13:52:58 (709396) DEBUG PluginLoader[39m Loading plugin @stryker-mutator/typescript-checker
+[36m13:52:58 (709396) DEBUG PluginLoader[39m Loading plugin file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/instrumenter/dist/src/frameworks/index.js
+[36m13:52:58 (709396) DEBUG PluginLoader[39m Loading plugin file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/core/dist/src/reporters/index.js
+[36m13:52:58 (709390) DEBUG PluginLoader[39m Loading plugin @stryker-mutator/jest-runner
+[36m13:52:58 (709390) DEBUG PluginLoader[39m Loading plugin @stryker-mutator/typescript-checker
+[36m13:52:58 (709390) DEBUG PluginLoader[39m Loading plugin file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/instrumenter/dist/src/frameworks/index.js
+[36m13:52:58 (709390) DEBUG PluginLoader[39m Loading plugin file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/core/dist/src/reporters/index.js
+[36m13:52:59 (709396) DEBUG ChildProcessProxyWorker[39m Changing current working directory for this process to /mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.stryker-tmp/sandbox-dEDEZG
+[36m13:52:59 (709396) DEBUG jestTestAdapterFactory[39m Detected Jest version 26.6.3
+[36m13:52:59 (709396) DEBUG JestTestRunner[39m Running jest with --findRelatedTests flag. Set jest.enableFindRelatedTests to false to run all tests on every mutant.
+[36m13:52:59 (709390) DEBUG ChildProcessProxyWorker[39m Changing current working directory for this process to /mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.stryker-tmp/sandbox-dEDEZG
+[36m13:52:59 (709390) DEBUG jestTestAdapterFactory[39m Detected Jest version 26.6.3
+[36m13:52:59 (709390) DEBUG JestTestRunner[39m Running jest with --findRelatedTests flag. Set jest.enableFindRelatedTests to false to run all tests on every mutant.
+[36m13:52:59 (709396) DEBUG JestTestRunner[39m Merging file-based config {
+  "roots": [
+    "<rootDir>/src"
+  ],
+  "collectCoverageFrom": [
+    "src/**/*.{js,jsx,ts,tsx}",
+    "!src/**/*.d.ts"
+  ],
+  "setupFiles": [
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-app-polyfill/jsdom.js"
+  ],
+  "setupFilesAfterEnv": [
+    "<rootDir>/src/setupTests.ts"
+  ],
+  "testMatch": [
+    "<rootDir>/src/**/__tests__/**/*.{js,jsx,ts,tsx}",
+    "<rootDir>/src/**/*.{spec,test}.{js,jsx,ts,tsx}"
+  ],
+  "testEnvironment": "jsdom",
+  "testRunner": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-circus/runner.js",
+  "transform": {
+    "^.+\\.(js|jsx|mjs|cjs|ts|tsx)$": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/babelTransform.js",
+    "^.+\\.css$": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/cssTransform.js",
+    "^(?!.*\\.(js|jsx|mjs|cjs|ts|tsx|css|json)$)": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/fileTransform.js"
+  },
+  "transformIgnorePatterns": [
+    "[/\\\\]node_modules[/\\\\].+\\.(js|jsx|mjs|cjs|ts|tsx)$",
+    "^.+\\.module\\.(css|sass|scss)$"
+  ],
+  "modulePaths": [],
+  "moduleNameMapper": {
+    "^react-native$": "react-native-web",
+    "^.+\\.module\\.(css|sass|scss)$": "identity-obj-proxy"
+  },
+  "moduleFileExtensions": [
+    "web.js",
+    "js",
+    "web.ts",
+    "ts",
+    "web.tsx",
+    "tsx",
+    "json",
+    "web.jsx",
+    "jsx",
+    "node"
+  ],
+  "watchPlugins": [
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-watch-typeahead/filename.js",
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-watch-typeahead/testname.js"
+  ],
+  "resetMocks": true,
+  "rootDir": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.stryker-tmp/sandbox-dEDEZG"
+}
+      with custom config {
+  "testPathPattern": "src/services/productFilters.test.ts"
+}
+      and default (internal) stryker config {
+  "collectCoverage": false,
+  "verbose": false,
+  "notify": false,
+  "bail": false,
+  "reporters": []
+}
+[36m13:52:59 (709212) DEBUG ChildProcessProxy[39m Started ChildProcessTestRunnerWorker in worker process 12 with pid 709419 
+[36m13:52:59 (709390) DEBUG JestTestRunner[39m Merging file-based config {
+  "roots": [
+    "<rootDir>/src"
+  ],
+  "collectCoverageFrom": [
+    "src/**/*.{js,jsx,ts,tsx}",
+    "!src/**/*.d.ts"
+  ],
+  "setupFiles": [
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-app-polyfill/jsdom.js"
+  ],
+  "setupFilesAfterEnv": [
+    "<rootDir>/src/setupTests.ts"
+  ],
+  "testMatch": [
+    "<rootDir>/src/**/__tests__/**/*.{js,jsx,ts,tsx}",
+    "<rootDir>/src/**/*.{spec,test}.{js,jsx,ts,tsx}"
+  ],
+  "testEnvironment": "jsdom",
+  "testRunner": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-circus/runner.js",
+  "transform": {
+    "^.+\\.(js|jsx|mjs|cjs|ts|tsx)$": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/babelTransform.js",
+    "^.+\\.css$": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/cssTransform.js",
+    "^(?!.*\\.(js|jsx|mjs|cjs|ts|tsx|css|json)$)": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/fileTransform.js"
+  },
+  "transformIgnorePatterns": [
+    "[/\\\\]node_modules[/\\\\].+\\.(js|jsx|mjs|cjs|ts|tsx)$",
+    "^.+\\.module\\.(css|sass|scss)$"
+  ],
+  "modulePaths": [],
+  "moduleNameMapper": {
+    "^react-native$": "react-native-web",
+    "^.+\\.module\\.(css|sass|scss)$": "identity-obj-proxy"
+  },
+  "moduleFileExtensions": [
+    "web.js",
+    "js",
+    "web.ts",
+    "ts",
+    "web.tsx",
+    "tsx",
+    "json",
+    "web.jsx",
+    "jsx",
+    "node"
+  ],
+  "watchPlugins": [
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-watch-typeahead/filename.js",
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-watch-typeahead/testname.js"
+  ],
+  "resetMocks": true,
+  "rootDir": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.stryker-tmp/sandbox-dEDEZG"
+}
+      with custom config {
+  "testPathPattern": "src/services/productFilters.test.ts"
+}
+      and default (internal) stryker config {
+  "collectCoverage": false,
+  "verbose": false,
+  "notify": false,
+  "bail": false,
+  "reporters": []
+}
+[36m13:52:59 (709212) DEBUG ChildProcessProxy[39m Started ChildProcessTestRunnerWorker in worker process 13 with pid 709426 
+[91m13:52:59 (709212) ERROR DryRunExecutor[39m One or more tests failed in the initial test run:
+	renders learn react link
+		Error: could not find react-redux context value; please ensure the component is wrapped in a <Provider>
+    at useReduxContext (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-redux/lib/hooks/useReduxContext.js:30:11)
+    at useSelector (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-redux/lib/hooks/useSelector.js:135:28)
+    at App (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.stryker-tmp/sandbox-dEDEZG/src/App.tsx:24:35)
+    at renderWithHooks (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-dom/cjs/react-dom.development.js:14985:18)
+    at mountIndeterminateComponent (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-dom/cjs/react-dom.development.js:17811:13)
+    at beginWork (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-dom/cjs/react-dom.development.js:19049:16)
+    at HTMLUnknownElement.callCallback (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-dom/cjs/react-dom.development.js:3945:14)
+    at HTMLUnknownElement.callTheUserObjectsOperation (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jsdom/lib/jsdom/living/generated/EventListener.js:26:30)
+    at innerInvokeEventListeners (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:338:25)
+    at invokeEventListeners (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:274:3)
+    at HTMLUnknownElementImpl._dispatch (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:221:9)
+    at HTMLUnknownElementImpl.dispatchEvent (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:94:17)
+    at HTMLUnknownElement.dispatchEvent (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jsdom/lib/jsdom/living/generated/EventTarget.js:231:34)
+    at Object.invokeGuardedCallbackDev (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-dom/cjs/react-dom.development.js:3994:16)
+    at invokeGuardedCallback (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-dom/cjs/react-dom.development.js:4056:31)
+    at beginWork$1 (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-dom/cjs/react-dom.development.js:23964:7)
+    at performUnitOfWork (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-dom/cjs/react-dom.development.js:22779:12)
+    at workLoopSync (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-dom/cjs/react-dom.development.js:22707:5)
+    at renderRootSync (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-dom/cjs/react-dom.development.js:22670:7)
+    at performSyncWorkOnRoot (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-dom/cjs/react-dom.development.js:22293:18)
+    at scheduleUpdateOnFiber (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-dom/cjs/react-dom.development.js:21881:7)
+    at updateContainer (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-dom/cjs/react-dom.development.js:25482:3)
+    at /mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-dom/cjs/react-dom.development.js:26021:7
+    at unbatchedUpdates (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-dom/cjs/react-dom.development.js:22431:12)
+    at legacyRenderSubtreeIntoContainer (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-dom/cjs/react-dom.development.js:26020:5)
+    at Object.render (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-dom/cjs/react-dom.development.js:26103:10)
+    at /mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@testing-library/react/dist/pure.js:101:25
+    at batchedUpdates$1 (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-dom/cjs/react-dom.development.js:22380:12)
+    at act (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-dom/cjs/react-dom-test-utils.development.js:1042:14)
+    at render (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@testing-library/react/dist/pure.js:97:26)
+    at Object.<anonymous> (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.stryker-tmp/sandbox-dEDEZG/src/App.test.tsx:6:9)
+    at Promise.then.completed (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-circus/build/utils.js:276:28)
+    at new Promise (<anonymous>)
+    at callAsyncCircusFn (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-circus/build/utils.js:216:10)
+    at _callCircusTest (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-circus/build/run.js:212:40)
+    at _runTest (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-circus/build/run.js:149:3)
+    at _runTestsForDescribeBlock (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-circus/build/run.js:63:9)
+    at run (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-circus/build/run.js:25:3)
+    at runAndTransformResultsToJestFormat (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:176:21)
+    at jestAdapter (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:109:19)
+    at runTestInternal (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-runner/build/runTest.js:380:16)
+    at runTest (/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-runner/build/runTest.js:472:34)
+[36m13:52:59 (709212) DEBUG Stryker[39m Not removing the temp dir because an error occurred
+[91m13:52:59 (709212) ERROR Stryker[39m There were failed tests in the initial test run.
+[36m13:52:59 (709212) DEBUG ChildProcessProxy[39m Disposing of worker process 709258
+[36m13:52:59 (709212) DEBUG ChildProcessProxy[39m Disposing of worker process 709314
+[36m13:52:59 (709212) DEBUG ChildProcessProxy[39m Disposing of worker process 709288
+[36m13:52:59 (709212) DEBUG ChildProcessProxy[39m Disposing of worker process 709287
+[36m13:52:59 (709212) DEBUG ChildProcessProxy[39m Disposing of worker process 709259
+[36m13:52:59 (709212) DEBUG ChildProcessProxy[39m Disposing of worker process 709320
+[36m13:52:59 (709212) DEBUG ChildProcessProxy[39m Disposing of worker process 709352
+[36m13:52:59 (709212) DEBUG ChildProcessProxy[39m Disposing of worker process 709345
+[36m13:52:59 (709212) DEBUG ChildProcessProxy[39m Disposing of worker process 709367
+[36m13:52:59 (709212) DEBUG ChildProcessProxy[39m Kill 709258
+[36m13:52:59 (709212) DEBUG ChildProcessProxy[39m Disposing of worker process 709396
+[36m13:52:59 (709212) DEBUG ChildProcessProxy[39m Disposing of worker process 709368
+[36m13:52:59 (709212) DEBUG ChildProcessProxy[39m Disposing of worker process 709390
+[36m13:52:59 (709212) DEBUG ChildProcessProxy[39m Kill 709314
+[36m13:52:59 (709212) DEBUG ChildProcessProxy[39m Kill 709288
+[36m13:52:59 (709212) DEBUG ChildProcessProxy[39m Kill 709287
+[36m13:52:59 (709212) DEBUG ChildProcessProxy[39m Kill 709259
+[36m13:52:59 (709212) DEBUG ChildProcessProxy[39m Kill 709320
+[36m13:52:59 (709212) DEBUG ChildProcessProxy[39m Kill 709352
+[36m13:52:59 (709212) DEBUG ChildProcessProxy[39m Kill 709345
+[36m13:52:59 (709212) DEBUG ChildProcessProxy[39m Kill 709367
+[36m13:52:59 (709212) DEBUG ChildProcessProxy[39m Kill 709396
+[36m13:52:59 (709212) DEBUG ChildProcessProxy[39m Kill 709368
+[36m13:52:59 (709212) DEBUG ChildProcessProxy[39m Kill 709390
+[36m13:52:59 (709419) DEBUG PluginLoader[39m Loading plugin @stryker-mutator/jest-runner
+[36m13:52:59 (709419) DEBUG PluginLoader[39m Loading plugin @stryker-mutator/typescript-checker
+[36m13:52:59 (709419) DEBUG PluginLoader[39m Loading plugin file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/instrumenter/dist/src/frameworks/index.js
+[36m13:52:59 (709419) DEBUG PluginLoader[39m Loading plugin file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/core/dist/src/reporters/index.js
+[36m13:52:59 (709426) DEBUG PluginLoader[39m Loading plugin @stryker-mutator/jest-runner
+[36m13:52:59 (709426) DEBUG PluginLoader[39m Loading plugin @stryker-mutator/typescript-checker
+[36m13:52:59 (709426) DEBUG PluginLoader[39m Loading plugin file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/instrumenter/dist/src/frameworks/index.js
+[36m13:52:59 (709426) DEBUG PluginLoader[39m Loading plugin file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/core/dist/src/reporters/index.js
+[36m13:53:00 (709419) DEBUG ChildProcessProxyWorker[39m Changing current working directory for this process to /mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.stryker-tmp/sandbox-dEDEZG
+[36m13:53:00 (709419) DEBUG jestTestAdapterFactory[39m Detected Jest version 26.6.3
+[36m13:53:00 (709419) DEBUG JestTestRunner[39m Running jest with --findRelatedTests flag. Set jest.enableFindRelatedTests to false to run all tests on every mutant.
+[36m13:53:00 (709426) DEBUG ChildProcessProxyWorker[39m Changing current working directory for this process to /mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.stryker-tmp/sandbox-dEDEZG
+[36m13:53:00 (709426) DEBUG jestTestAdapterFactory[39m Detected Jest version 26.6.3
+[36m13:53:00 (709426) DEBUG JestTestRunner[39m Running jest with --findRelatedTests flag. Set jest.enableFindRelatedTests to false to run all tests on every mutant.
+[36m13:53:00 (709419) DEBUG JestTestRunner[39m Merging file-based config {
+  "roots": [
+    "<rootDir>/src"
+  ],
+  "collectCoverageFrom": [
+    "src/**/*.{js,jsx,ts,tsx}",
+    "!src/**/*.d.ts"
+  ],
+  "setupFiles": [
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-app-polyfill/jsdom.js"
+  ],
+  "setupFilesAfterEnv": [
+    "<rootDir>/src/setupTests.ts"
+  ],
+  "testMatch": [
+    "<rootDir>/src/**/__tests__/**/*.{js,jsx,ts,tsx}",
+    "<rootDir>/src/**/*.{spec,test}.{js,jsx,ts,tsx}"
+  ],
+  "testEnvironment": "jsdom",
+  "testRunner": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-circus/runner.js",
+  "transform": {
+    "^.+\\.(js|jsx|mjs|cjs|ts|tsx)$": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/babelTransform.js",
+    "^.+\\.css$": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/cssTransform.js",
+    "^(?!.*\\.(js|jsx|mjs|cjs|ts|tsx|css|json)$)": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/fileTransform.js"
+  },
+  "transformIgnorePatterns": [
+    "[/\\\\]node_modules[/\\\\].+\\.(js|jsx|mjs|cjs|ts|tsx)$",
+    "^.+\\.module\\.(css|sass|scss)$"
+  ],
+  "modulePaths": [],
+  "moduleNameMapper": {
+    "^react-native$": "react-native-web",
+    "^.+\\.module\\.(css|sass|scss)$": "identity-obj-proxy"
+  },
+  "moduleFileExtensions": [
+    "web.js",
+    "js",
+    "web.ts",
+    "ts",
+    "web.tsx",
+    "tsx",
+    "json",
+    "web.jsx",
+    "jsx",
+    "node"
+  ],
+  "watchPlugins": [
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-watch-typeahead/filename.js",
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-watch-typeahead/testname.js"
+  ],
+  "resetMocks": true,
+  "rootDir": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.stryker-tmp/sandbox-dEDEZG"
+}
+      with custom config {
+  "testPathPattern": "src/services/productFilters.test.ts"
+}
+      and default (internal) stryker config {
+  "collectCoverage": false,
+  "verbose": false,
+  "notify": false,
+  "bail": false,
+  "reporters": []
+}
+[36m13:53:00 (709212) DEBUG ChildProcessProxy[39m Disposing of worker process 709419
+[36m13:53:00 (709212) DEBUG ChildProcessProxy[39m Kill 709419
+[36m13:53:00 (709426) DEBUG JestTestRunner[39m Merging file-based config {
+  "roots": [
+    "<rootDir>/src"
+  ],
+  "collectCoverageFrom": [
+    "src/**/*.{js,jsx,ts,tsx}",
+    "!src/**/*.d.ts"
+  ],
+  "setupFiles": [
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-app-polyfill/jsdom.js"
+  ],
+  "setupFilesAfterEnv": [
+    "<rootDir>/src/setupTests.ts"
+  ],
+  "testMatch": [
+    "<rootDir>/src/**/__tests__/**/*.{js,jsx,ts,tsx}",
+    "<rootDir>/src/**/*.{spec,test}.{js,jsx,ts,tsx}"
+  ],
+  "testEnvironment": "jsdom",
+  "testRunner": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-circus/runner.js",
+  "transform": {
+    "^.+\\.(js|jsx|mjs|cjs|ts|tsx)$": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/babelTransform.js",
+    "^.+\\.css$": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/cssTransform.js",
+    "^(?!.*\\.(js|jsx|mjs|cjs|ts|tsx|css|json)$)": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/react-scripts/config/jest/fileTransform.js"
+  },
+  "transformIgnorePatterns": [
+    "[/\\\\]node_modules[/\\\\].+\\.(js|jsx|mjs|cjs|ts|tsx)$",
+    "^.+\\.module\\.(css|sass|scss)$"
+  ],
+  "modulePaths": [],
+  "moduleNameMapper": {
+    "^react-native$": "react-native-web",
+    "^.+\\.module\\.(css|sass|scss)$": "identity-obj-proxy"
+  },
+  "moduleFileExtensions": [
+    "web.js",
+    "js",
+    "web.ts",
+    "ts",
+    "web.tsx",
+    "tsx",
+    "json",
+    "web.jsx",
+    "jsx",
+    "node"
+  ],
+  "watchPlugins": [
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-watch-typeahead/filename.js",
+    "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/jest-watch-typeahead/testname.js"
+  ],
+  "resetMocks": true,
+  "rootDir": "/mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/.stryker-tmp/sandbox-dEDEZG"
+}
+      with custom config {
+  "testPathPattern": "src/services/productFilters.test.ts"
+}
+      and default (internal) stryker config {
+  "collectCoverage": false,
+  "verbose": false,
+  "notify": false,
+  "bail": false,
+  "reporters": []
+}
+[36m13:53:00 (709212) DEBUG ChildProcessProxy[39m Disposing of worker process 709426
+[36m13:53:00 (709212) DEBUG ChildProcessProxy[39m Kill 709426
+[36m13:53:00 (709212) DEBUG ChildProcessProxy[39m Disposing of worker process 709236
+[36m13:53:00 (709212) DEBUG ChildProcessProxy[39m Kill 709236
+file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/core/dist/src/process/3-dry-run-executor.js:65
+                    throw new ConfigError('There were failed tests in the initial test run.');
+                          ^
+
+ConfigError: There were failed tests in the initial test run.
+    at DryRunExecutor.validateResultCompleted (file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/core/dist/src/process/3-dry-run-executor.js:65:27)
+    at DryRunExecutor.executeDryRun (file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/core/dist/src/process/3-dry-run-executor.js:96:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async WorkItem.execute (file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/core/dist/src/concurrent/pool.js:32:28)
+    at async file:///mnt/DATA2/www/ecoleIT/test/ecommerce_timewatch_with_tests/node_modules/@stryker-mutator/core/dist/src/concurrent/pool.js:69:13 {
+  innerError: undefined
+}
+
+Node.js v22.20.0

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://schema.stryker-mutator.io/stryker-config.schema.json",
+  "packageManager": "npm",
+  "reporters": ["html", "clear-text", "progress"],
+  "testRunner": "jest",
+  "coverageAnalysis": "perTest",
+  "jest": {
+    "projectType": "create-react-app",
+    "config": {
+      "testPathPattern": "src/services/productFilters.test.ts"
+    }
+  },
+  "mutate": [
+    "src/services/productFilters.ts"
+  ]
+}
