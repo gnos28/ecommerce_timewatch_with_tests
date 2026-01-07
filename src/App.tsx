@@ -10,12 +10,18 @@ import CartListPage from "./pages/cartList";
 import CurrentProductPage from "./pages/currentProduct";
 import Home from "./pages/home";
 import React, { useState } from "react";
+import SuccessModal from "./components/SuccessModal";
+import { useSelector, useDispatch } from "react-redux";
+import { RootState } from "./types";
+
+import About from "./pages/About";
+import Contact from "./pages/Contact";
 
 function App() {
   
   const [quantity, setQuantity] = useState(0);
-
-  //And note that we use : to signify a variable in the URL, just like we do in CurrentProductPage component path.
+  const notification = useSelector((state: RootState) => state.notification);
+  const dispatch = useDispatch();
 
   return (
     <Router>
@@ -24,6 +30,8 @@ function App() {
         <NavBar />
         <Routes>
           <Route path="/" element={<Home />}></Route>
+          <Route path="/about" element={<About />}></Route>
+          <Route path="/contact" element={<Contact />}></Route>
           <Route path="/wishList" element={<WishListPage />}></Route>
           <Route
             path="/shoppingCart"
@@ -32,6 +40,12 @@ function App() {
           <Route path="/product/:id" element={<CurrentProductPage />}></Route>
         </Routes>
         <Footer />
+        <SuccessModal 
+          isOpen={notification.isOpen} 
+          onClose={() => dispatch({ type: "HIDE_NOTIFICATION" })}
+          message={notification.message}
+          title={notification.title}
+        />
       </div>
     </Router>
   );
