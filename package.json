@@ -60,6 +60,9 @@
     "@types/react-router-dom": "^5.3.3",
     "@types/styled-components": "^5.1.36",
     "gh-pages": "^3.2.3",
-    "typescript": "^5.9.3"
+    "typescript": "^4.9.5"
+  },
+  "overrides": {
+    "@babel/core": "^7.13.0"
   }
 }
